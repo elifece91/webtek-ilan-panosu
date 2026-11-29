@@ -40,3 +40,19 @@ footer {
   text-align: center;
   padding: 1rem;
 }
+
+
+#ilanlar {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.kart {
+  background: white;
+  border-left: 4px solid var(--ana);
+  border-radius: 8px;
+  padding: 1rem;
+}
