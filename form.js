@@ -7,3 +7,4 @@ form.addEventListener("submit", (olay) => {
   ileti.textContent = "Başvurunuz alındı.";
   form.reset();                        // alanları temizle
 });
+
